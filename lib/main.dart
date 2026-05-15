@@ -3,7 +3,6 @@ import 'package:get/get.dart';
 
 import 'routes/app_pages.dart';
 import 'routes/app_routes.dart';
-import 'view/pages/product_page.dart';
   
 void main() {
   runApp(const MyApp());
@@ -12,16 +11,14 @@ void main() {
 class MyApp extends StatelessWidget {
   const MyApp({super.key});
 
-  // This widget is the root of your application.
   @override
-   Widget build(BuildContext context) {
+  Widget build(BuildContext context) {
     return GetMaterialApp(
       title: 'GetX App',
       debugShowCheckedModeBanner: false,
-      initialRoute: AppRoutes.products, // route awal aplikasi
-      getPages: AppPages.routes, // daftar semua route
+      initialRoute: AppRoutes.products,
+      getPages: AppPages.routes,
     );
-
   }
 
 }
